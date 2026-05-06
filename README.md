@@ -1,6 +1,6 @@
 # Project DNA Extraction Templates｜项目 DNA 提取模板
 
-A bilingual template system for extracting the architecture-level “DNA” of a software project and turning it into a clean-room rebuild blueprint for coding agents.
+A template system for extracting the architecture-level “DNA” of a software project and turning it into a clean-room rebuild blueprint for coding agents.
 
 用于从软件项目中提取架构级「项目 DNA」，并生成可供 Coding Agent 使用的原创重实现蓝图。
 
